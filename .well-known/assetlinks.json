@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.rettoaulia.kasmasjid",
+        "sha256_cert_fingerprints": ["48:B7:2D:BA:57:70:DF:26:67:DE:BC:B2:CB:19:E2:40:CE:40:B7:AE:B5:9D:5D:A3:D4:C6:FE:E6:94:93:FA:16"]
+      }
+    }]
