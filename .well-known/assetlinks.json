@@ -28,5 +28,14 @@
         "6F:EF:3A:10:F8:FF:07:13:D7:E4:B7:34:9A:D5:4C:07:E1:37:25:29:D0:42:C4:C2:8A:F6:7D:3E:9C:F5:F2:71"
       ]
     }
-  }
+  },
+  {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.rettoaulia.kasmasjid",
+        "sha256_cert_fingerprints": ["2C:7F:DF:A9:29:48:50:9C:7C:79:44:98:E9:2E:96:61:B9:64:43:5C:71:10:70:49:55:D8:5F:32:BB:28:0B:94"]
+      }
+    }
 ]
+
