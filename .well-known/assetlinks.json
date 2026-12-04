@@ -36,6 +36,16 @@
         "package_name": "com.rettoaulia.kasmasjid",
         "sha256_cert_fingerprints": ["2C:7F:DF:A9:29:48:50:9C:7C:79:44:98:E9:2E:96:61:B9:64:43:5C:71:10:70:49:55:D8:5F:32:BB:28:0B:94"]
       }
+    },
+  {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.rettoaulia.alhidayah",
+        "sha256_cert_fingerprints": ["E1:BA:8C:48:2E:5B:70:66:8A:1D:69:77:BD:DC:44:67:C8:C0:7C:FA:56:6B:7A:5C:22:41:4A:24:BD:63:28:32"]
+      }
     }
 ]
+
+
 
