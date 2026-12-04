@@ -1,10 +1,22 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.rettoaulia17_creator.twa",
-    "sha256_cert_fingerprints": [
-      "BE:1C:B4:95:FA:4E:A0:88:1C:50:67:C3:E0:B4:15:E6:76:57:6C:69:BE:73:CF:D8:13:48:96:13:78:20:86:3C"
-    ]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.rettoaulia17_creator.twa",
+      "sha256_cert_fingerprints": [
+        "BE:1C:B4:95:FA:4E:A0:88:1C:50:67:C3:E0:B4:15:E6:76:57:6C:69:BE:73:CF:D8:13:48:96:13:78:20:86:3C"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rettoaulia.rt0207",
+      "sha256_cert_fingerprints": [
+        "BB:34:C3:E5:5A:2E:07:5D:57:14:AA:57:68:5B:F5:9A:D5:F1:99:72:A4:74:C1:A4:44:EC:10:15:9D:58:95:EE"
+      ]
+    }
   }
-}]
+]
