@@ -10,15 +10,13 @@
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.rettoaulia.rt0207",
-      "sha256_cert_fingerprints": [
-        "8A:C7:47:6C:B2:35:28:FB:84:FA:ED:34:8B:47:62:77:8E:6B:70:EF:4D:D7:CF:49:4D:40:BD:20:73:12:16:EA"
-      ]
-    }
-  },
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.rettoaulia.rt0207",
+        "sha256_cert_fingerprints": ["27:10:60:EF:A4:37:13:FA:19:EC:EA:60:9F:D6:E9:A3:4B:42:E1:D1:82:A6:0D:5C:20:06:AD:FC:F5:15:05:78"]
+      }
+    },
   {
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
