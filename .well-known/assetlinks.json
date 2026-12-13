@@ -21,10 +21,10 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "com.rettoaulia.gonertene",
-        "sha256_cert_fingerprints": ["14:A2:63:17:12:16:DD:4E:B6:1B:06:5A:D6:37:42:7C:23:3E:54:BF:EF:A4:B8:D9:24:97:C3:75:7D:FC:04:3B"]
+        "package_name": "com.rettoaulia17_creator.goneertene",
+        "sha256_cert_fingerprints": ["5F:21:BB:92:98:47:3E:F0:53:EB:F3:34:98:C4:95:AA:80:9F:EE:F4:F8:6A:EE:1C:20:D5:41:90:59:23:A8:F2"]
       }
-  },
+    },
   {
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
