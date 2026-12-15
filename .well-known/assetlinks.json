@@ -13,8 +13,8 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "com.rettoaulia.rt0207",
-        "sha256_cert_fingerprints": ["D3:67:3F:11:BB:EF:B1:D7:4B:F3:34:74:B0:83:E6:6B:62:A6:BB:9A:C6:68:4D:34:EF:EA:2A:EB:64:DD:12:3B"]
+        "package_name": "com.rettoaulia17_creator.rt0207",
+        "sha256_cert_fingerprints": ["C6:88:3F:4F:58:95:FE:3E:04:9E:5C:44:1C:E6:14:A2:0B:D2:8A:8F:BA:62:A8:AC:72:1E:A9:4C:1E:7D:E5:31"]
       }
     },
   {
