@@ -8,15 +8,7 @@
         "BE:1C:B4:95:FA:4E:A0:88:1C:50:67:C3:E0:B4:15:E6:76:57:6C:69:BE:73:CF:D8:13:48:96:13:78:20:86:3C"
       ]
     }
-  },
-  {
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.rettoaulia17_creator.rt0207",
-        "sha256_cert_fingerprints": ["C6:88:3F:4F:58:95:FE:3E:04:9E:5C:44:1C:E6:14:A2:0B:D2:8A:8F:BA:62:A8:AC:72:1E:A9:4C:1E:7D:E5:31"]
-      }
-    },
+  },  
   {
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
@@ -29,24 +21,8 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "com.rettoaulia.kasmasjid",
-        "sha256_cert_fingerprints": ["2C:7F:DF:A9:29:48:50:9C:7C:79:44:98:E9:2E:96:61:B9:64:43:5C:71:10:70:49:55:D8:5F:32:BB:28:0B:94"]
-      }
-    },
-  {
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.rettoaulia.alhidayah",
-        "sha256_cert_fingerprints": ["E1:BA:8C:48:2E:5B:70:66:8A:1D:69:77:BD:DC:44:67:C8:C0:7C:FA:56:6B:7A:5C:22:41:4A:24:BD:63:28:32"]
-      }
-    },
-  {
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.rettoaulia.almukhlisin",
-        "sha256_cert_fingerprints": ["B3:95:EE:61:BF:FB:46:E4:E8:63:F1:9A:B4:92:D2:DB:74:E6:1E:47:07:12:39:07:59:3F:9B:3F:45:B0:ED:CD"]
+        "package_name": "com.rettoaulia17_creator.rt0207",
+        "sha256_cert_fingerprints": ["DB:42:B9:B2:46:28:58:AA:EC:6D:C8:B5:E8:37:D9:D3:F7:7D:6E:F3:4E:38:ED:55:1D:70:CD:1C:F4:89:6D:4A"]
       }
     }
 ]
