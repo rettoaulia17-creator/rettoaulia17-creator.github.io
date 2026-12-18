@@ -8,15 +8,7 @@
         "BE:1C:B4:95:FA:4E:A0:88:1C:50:67:C3:E0:B4:15:E6:76:57:6C:69:BE:73:CF:D8:13:48:96:13:78:20:86:3C"
       ]
     }
-  },  
-  {
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.rettoaulia17_creator.goneertene",
-        "sha256_cert_fingerprints": ["5F:21:BB:92:98:47:3E:F0:53:EB:F3:34:98:C4:95:AA:80:9F:EE:F4:F8:6A:EE:1C:20:D5:41:90:59:23:A8:F2"]
-      }
-    },
+  },
   {
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
@@ -24,9 +16,14 @@
         "package_name": "com.rettoaulia17_creator.rt0207",
         "sha256_cert_fingerprints": ["DB:42:B9:B2:46:28:58:AA:EC:6D:C8:B5:E8:37:D9:D3:F7:7D:6E:F3:4E:38:ED:55:1D:70:CD:1C:F4:89:6D:4A"]
       }
+    },
+  {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.rettoaulia17_creator.goneertene",
+        "sha256_cert_fingerprints": ["5F:21:BB:92:98:47:3E:F0:53:EB:F3:34:98:C4:95:AA:80:9F:EE:F4:F8:6A:EE:1C:20:D5:41:90:59:23:A8:F2"]
+      }
     }
 ]
-
-
-
 
