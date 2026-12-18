@@ -1,15 +1,5 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "io.github.rettoaulia17_creator.twa",
-      "sha256_cert_fingerprints": [
-        "BE:1C:B4:95:FA:4E:A0:88:1C:50:67:C3:E0:B4:15:E6:76:57:6C:69:BE:73:CF:D8:13:48:96:13:78:20:86:3C"
-      ]
-    }
-  },
-  {
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
